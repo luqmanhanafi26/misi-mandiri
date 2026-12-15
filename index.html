@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Misi Mandiri — 15 Menit Anak Pintar & Disiplin Tanpa Print</title>
+  <meta name="description" content="Web App PWA Misi Harian, Calm Interactive Worksheet PAUD/TK & Kuis Kurikulum Merdeka SD untuk keluarga Ibu Bekerja Indonesia.">
+  <meta name="theme-color" content="#4E9488">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css?v=1.0.0">
+</head>
+<body>
+  <!-- Bilah progres atas tipis (muncul hanya saat ada panggilan jaringan aktif) -->
+  <div id="topProgress" class="top-progress" hidden></div>
+
+  <!-- Root Aplikasi SPA Instan -->
+  <div id="app" class="app-root"></div>
+
+  <!-- Wadah Modal / Dialog & Toast -->
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-wrap" aria-live="polite"></div>
+
+  <script defer src="./js/config.js?v=1.0.0"></script>
+  <script defer src="./js/demo.js?v=1.0.0"></script>
+  <script defer src="./js/core.js?v=1.0.0"></script>
+  <script defer src="./js/ai-setup.js?v=1.0.0"></script>
+  <script defer src="./js/child-views.js?v=1.0.0"></script>
+  <script defer src="./js/mama-views.js?v=1.0.0"></script>
+  <script defer src="./js/owner-views.js?v=1.0.0"></script>
+</body>
+</html>
